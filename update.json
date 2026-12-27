@@ -1,10 +1,10 @@
 {
-  "versionCode": 22,
-  "versionName": "22.0",
-  "notes": "Lembrete para criar o perfil e envio do perfil para o PC pelo SerpConnect.",
-  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v22.apk",
-  "plusCode": 13,
-  "plusName": "2.10",
-  "plusApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.10.apk",
-  "plusDirectApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.10_direto.apk"
+  "versionCode": 23,
+  "versionName": "23.0",
+  "notes": "SerpFriends: texto e áudio também fora do mesmo Wi-Fi.",
+  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v23.apk",
+  "plusCode": 14,
+  "plusName": "2.11",
+  "plusApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.11.apk",
+  "plusDirectApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.11_direto.apk"
 }

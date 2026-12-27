@@ -118,3 +118,7 @@ O Serpdroid OS é uma tela inicial para Android que começou para dar vida nova 
 ## v22 / Plus 2.10
 
 - Configurações: botão para criar o perfil quando falta algo, e para mandar o perfil ao SerpDesk (SerpConnect 1.1).
+
+## v23 / Plus 2.11
+
+- SerpFriends: mensagens de texto e áudio entre redes diferentes. Vão cifradas do celular e passam por um servidor (Supabase). Ligação continua só na mesma rede.
