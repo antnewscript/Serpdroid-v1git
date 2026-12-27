@@ -1,10 +1,10 @@
 {
-  "versionCode": 21,
-  "versionName": "21.0",
-  "notes": "SerpConnect na loja. O envio de feedback foi retirado.",
-  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v21.apk",
-  "plusCode": 12,
-  "plusName": "2.9",
-  "plusApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.9.apk",
-  "plusDirectApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.9_direto.apk"
+  "versionCode": 22,
+  "versionName": "22.0",
+  "notes": "Lembrete para criar o perfil e envio do perfil para o PC pelo SerpConnect.",
+  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v22.apk",
+  "plusCode": 13,
+  "plusName": "2.10",
+  "plusApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.10.apk",
+  "plusDirectApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.10_direto.apk"
 }

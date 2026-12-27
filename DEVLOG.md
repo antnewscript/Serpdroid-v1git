@@ -114,3 +114,7 @@ O Serpdroid OS é uma tela inicial para Android que começou para dar vida nova 
 
 - SerpConnect na loja: manda textos, fotos e arquivos do celular para o SerpDesk no PC, no mesmo Wi-Fi (sem criptografia).
 - O envio de feedback foi retirado.
+
+## v22 / Plus 2.10
+
+- Configurações: botão para criar o perfil quando falta algo, e para mandar o perfil ao SerpDesk (SerpConnect 1.1).
