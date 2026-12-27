@@ -122,3 +122,7 @@ O Serpdroid OS é uma tela inicial para Android que começou para dar vida nova 
 ## v23 / Plus 2.11
 
 - SerpFriends: mensagens de texto e áudio entre redes diferentes. Vão cifradas do celular e passam por um servidor (Supabase). Ligação continua só na mesma rede.
+
+## v24 / Plus 2.12
+
+- SerpFriends com interface nova: lista com prévia e não lidas, balões com hora, envio de foto, áudio segurando o microfone (para cima trava), bloquear e desbloquear, configurações.

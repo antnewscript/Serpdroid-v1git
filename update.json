@@ -1,10 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "23.0",
-  "notes": "SerpFriends: texto e áudio também fora do mesmo Wi-Fi.",
-  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v23.apk",
-  "plusCode": 14,
-  "plusName": "2.11",
-  "plusApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.11.apk",
-  "plusDirectApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.11_direto.apk"
+  "versionCode": 24,
+  "versionName": "24.0",
+  "notes": "SerpFriends de cara nova: fotos, áudio segurando o botão, bloquear contato e mais ajustes.",
+  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v24.apk",
+  "plusCode": 15,
+  "plusName": "2.12",
+  "plusApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.12.apk",
+  "plusDirectApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.12_direto.apk"
 }
