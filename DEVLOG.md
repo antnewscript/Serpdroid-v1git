@@ -127,7 +127,7 @@ O Serpdroid OS é uma tela inicial para Android que começou para dar vida nova 
 
 - SerpFriends com interface nova: lista com prévia e não lidas, balões com hora, envio de foto, áudio segurando o microfone (para cima trava), bloquear e desbloquear, configurações.
 
-## v25 / Plus 2.13 (27/12, ainda não publicada)
+## v25 / Plus 2.13 (27/12)
 
 **Várias línguas** nos menus e telas principais, escolhidas em Configurações, no botão 🌐:
 
@@ -148,5 +148,7 @@ Só uma parte do texto está traduzida; o resto continua em português. As tradu
 - 📻 **SerpRádio:** walkie-talkie entre amigos, segurando um botão para falar. Só na mesma rede Wi-Fi.
 - ⚡ **Modo Turbo:** tela inicial só com relógio e lista de apps em texto, pensada para celular fraco. O ganho de velocidade ainda não foi medido.
 - 🆘 **Botão SOS:** segurando por 2 segundos, manda um pedido de ajuda aos amigos que você marcar. **Não é uma chamada de emergência** e não avisa polícia nem socorro.
+
+**Animações novas**, desenhadas no próprio app: download enchendo como líquido, arcos procurando o Wi-Fi, pontinhos na loja, barrinhas chamando no SerpFriends, anel enquanto segura o SOS e bateria carregando no Plus.
 
 Nada desta versão foi testado em um celular ainda.

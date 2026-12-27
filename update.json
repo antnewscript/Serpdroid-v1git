@@ -1,10 +1,10 @@
 {
-  "versionCode": 24,
-  "versionName": "24.0",
-  "notes": "SerpFriends de cara nova: fotos, áudio segurando o botão, bloquear contato e mais ajustes.",
-  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v24.apk",
-  "plusCode": 15,
-  "plusName": "2.12",
-  "plusApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.12.apk",
-  "plusDirectApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.12_direto.apk"
+  "versionCode": 25,
+  "versionName": "25.0",
+  "notes": "Várias línguas, SerpRádio, Modo Turbo, botão SOS e animações novas.",
+  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v25.apk",
+  "plusCode": 16,
+  "plusName": "2.13",
+  "plusApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.13.apk",
+  "plusDirectApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.13_direto.apk"
 }
