@@ -108,7 +108,7 @@ Amizade, mensagens e voz funcionam com os dois aparelhos **no mesmo Wi-Fi**. Nã
 
 Mensagens e voz entre amigos são cifradas e vão direto de um aparelho ao outro. No teclado, a tradução envia o trecho ao [MyMemory](https://mymemory.translated.net) só quando você toca no botão, e a voz usa o serviço de voz do aparelho (em geral o do Google).
 
-O Serpdroid não tem servidor próprio nem coleta dados: PIN, notas e arquivos ficam no aparelho. No Plus, o nome da cidade que você escolher para o clima é enviado ao [Open-Meteo](https://open-meteo.com). A SerpStore baixa os apps direto dos sites deles.
+PIN, notas e arquivos ficam no aparelho. No SerpFriends, as mensagens entre redes diferentes (texto, áudio e foto) passam cifradas por um servidor do projeto no Supabase, que guarda o código de cada aparelho cadastrado e as mensagens ainda não entregues, por até 7 dias. No Plus, o nome da cidade que você escolher para o clima é enviado ao [Open-Meteo](https://open-meteo.com). A SerpStore baixa os apps direto dos sites deles.
 
 ## Avisos
 

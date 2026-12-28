@@ -108,7 +108,7 @@ Está vindo um envio de dentro do app, para um painel com senha. A imagem abaixo
 
 ## Resumo
 
-O Serpdroid OS é uma tela inicial para Android que começou para dar vida nova a um Galaxy J1 Mini. Tem duas edições (Clássico, para Android 5.1, e Plus, para Android 10 ou mais novo), apps próprios, amigos por toque com chat e voz, teclado e atualização pelo GitHub. Não tem servidor próprio; o que sai do aparelho está descrito no [README](README.md#privacidade). É um projeto pessoal, sem garantia, e várias telas ainda não foram testadas em muitos aparelhos.
+O Serpdroid OS é uma tela inicial para Android que começou para dar vida nova a um Galaxy J1 Mini. Tem duas edições (Clássico, para Android 5.1, e Plus, para Android 10 ou mais novo), apps próprios, amigos por toque com chat e voz, teclado e atualização pelo GitHub. Para as mensagens entre redes diferentes existe um servidor no Supabase; o que sai do aparelho está descrito no [README](README.md#privacidade). É um projeto pessoal, sem garantia, e várias telas ainda não foram testadas em muitos aparelhos.
 
 ## v21 / Plus 2.9
 
@@ -152,3 +152,7 @@ Só uma parte do texto está traduzida; o resto continua em português. As tradu
 **Animações novas**, desenhadas no próprio app: download enchendo como líquido, arcos procurando o Wi-Fi, pontinhos na loja, barrinhas chamando no SerpFriends, anel enquanto segura o SOS e bateria carregando no Plus.
 
 Nada desta versão foi testado em um celular ainda.
+
+## Servidor para mensagens (27/12)
+
+O SerpFriends agora manda texto, áudio e foto entre redes diferentes, como o Wi-Fi de casa e os dados móveis. As mensagens saem cifradas do celular, passam pelo nosso servidor (no Supabase, plano grátis) e expiram em 7 dias. Ligação e SerpRádio continuam só no mesmo Wi-Fi. O servidor pode pausar se ficar uma semana sem uso. Ainda precisa ser testado nos celulares.
