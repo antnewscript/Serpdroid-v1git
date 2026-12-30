@@ -1,0 +1,51 @@
+name: Build Serpdroid Assistente
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "serpdroid-assistente-v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+
+      - name: Build Android APK
+        working-directory: SerpdroidAssistente
+        run: gradle --no-daemon :app:assembleDebug
+
+      - name: Prepare APK
+        run: cp SerpdroidAssistente/app/build/outputs/apk/debug/app-debug.apk SerpdroidAssistente.apk
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: SerpdroidAssistente
+          path: SerpdroidAssistente.apk
+          if-no-files-found: error
+
+      - name: Publish APK release
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" SerpdroidAssistente.apk \
+            --title "Serpdroid Assistente $GITHUB_REF_NAME" \
+            --notes "App companheiro para Android 5.1 ou mais recente. Requer um PC na mesma rede Wi-Fi rodando Ollama e o servidor local do SerpDesk. Esta primeira versão é uma compilação de teste; leia o README antes de instalar."

@@ -15,6 +15,16 @@ São duas edições:
 | **Serpdroid Plus 2.13** | Android 10 ou mais novo | [SerpdroidPlus_v2.13.apk](SerpdroidPlus_v2.13.apk) |
 | **Serpdroid Clássico (v25)** | Android 5.1, feito para o Galaxy J1 Mini | [SerpdroidOS_v25.apk](SerpdroidOS_v25.apk) |
 
+## Serpdroid Assistente (app separado, em teste)
+
+O assistente-gato é um app separado do launcher Serpdroid OS. Ele pode ser instalado ao lado do Serpdroid em Android 5.1 ou mais recente e conversa com um modelo Ollama que roda em um PC na mesma rede Wi-Fi. O celular não executa o modelo localmente; o PC precisa ficar ligado.
+
+1. No PC, instale Python 3 e [Ollama](https://ollama.com/), baixe um modelo (`ollama pull qwen2.5:3b`) e baixe o [SerpDesk.html](https://raw.githubusercontent.com/antnewscript/SerpDesk/main/SerpDesk.html) e o [serpdesk_local.py](https://raw.githubusercontent.com/antnewscript/SerpDesk/main/serpdesk_local.py) para a mesma pasta.
+2. Na pasta onde está `serpdesk_local.py`, execute `python serpdesk_local.py --lan` (no Windows, pode usar `py -3 serpdesk_local.py --lan`). Anote o endereço e o código temporário que aparecem no terminal.
+3. Baixe o [APK mais recente do Serpdroid Assistente](https://github.com/antnewscript/Serpdroid-v1git/releases/latest/download/SerpdroidAssistente.apk), instale-o no celular, e informe o endereço e o código do PC.
+
+Use apenas em uma rede Wi-Fi confiável. A conexão entre celular e PC é local e não criptografada. O modo tarefas ajuda a planejar, mas não controla o aparelho nem acessa arquivos ou calendário. Esta é uma versão inicial de teste, não uma atualização do launcher Serpdroid.
+
 ## Serpdroid Plus
 
 > As versões 2.13 e v25 existem neste repositório, mas **ainda não foram testadas em um celular**. Se algo falhar, anote o que você fez e o modelo do aparelho.
