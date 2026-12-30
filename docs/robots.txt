@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://antnewscript.github.io/Serpdroid-v1git/sitemap.xml

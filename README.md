@@ -2,7 +2,9 @@
 
 # Serpdroid OS
 
-Tela inicial (launcher) para Android, feita por Antônio Ângelo. Não substitui o sistema do celular.
+**Serpdroid OS** é um launcher (tela inicial alternativa) para Android, feito por Antônio Ângelo. Organiza aplicativos em páginas; o Plus também inclui gaveta de apps, widgets e personalização. O Serpdroid não substitui o Android. Instale o APK e escolha o Serpdroid como tela inicial nas configurações do aparelho.
+
+Acesse o [site oficial do Serpdroid OS](https://antnewscript.github.io/Serpdroid-v1git/) para conhecer as edições e baixar os APKs.
 
 A história do projeto está no **[Devlog](DEVLOG.md)**.
 
