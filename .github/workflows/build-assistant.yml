@@ -48,4 +48,5 @@ jobs:
         run: |
           gh release create "$GITHUB_REF_NAME" SerpdroidAssistente.apk \
             --title "Serpdroid Assistente $GITHUB_REF_NAME" \
-            --notes "App companheiro para Android 5.1 ou mais recente. Requer um PC na mesma rede Wi-Fi rodando Ollama e o servidor local do SerpDesk. Esta primeira versão é uma compilação de teste; leia o README antes de instalar."
+            --prerelease \
+            --notes "App companheiro para Android 5.1 ou mais recente. Requer um PC na mesma rede Wi-Fi rodando Ollama e o servidor local do SerpDesk. Esta primeira versão é uma compilação de teste assinada com chave de depuração; não é uma atualização do launcher Serpdroid. Leia o README antes de instalar."

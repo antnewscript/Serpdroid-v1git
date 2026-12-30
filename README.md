@@ -21,9 +21,9 @@ O assistente-gato é um app separado do launcher Serpdroid OS. Ele pode ser inst
 
 1. No PC, instale Python 3 e [Ollama](https://ollama.com/), baixe um modelo (`ollama pull qwen2.5:3b`) e baixe o [SerpDesk.html](https://raw.githubusercontent.com/antnewscript/SerpDesk/main/SerpDesk.html) e o [serpdesk_local.py](https://raw.githubusercontent.com/antnewscript/SerpDesk/main/serpdesk_local.py) para a mesma pasta.
 2. Na pasta onde está `serpdesk_local.py`, execute `python serpdesk_local.py --lan` (no Windows, pode usar `py -3 serpdesk_local.py --lan`). Anote o endereço e o código temporário que aparecem no terminal.
-3. Baixe o [APK mais recente do Serpdroid Assistente](https://github.com/antnewscript/Serpdroid-v1git/releases/latest/download/SerpdroidAssistente.apk), instale-o no celular, e informe o endereço e o código do PC.
+3. Baixe o [APK de teste do Serpdroid Assistente](https://github.com/antnewscript/Serpdroid-v1git/releases/download/serpdroid-assistente-v1.0.0-alpha.1/SerpdroidAssistente.apk), instale-o no celular, e informe o endereço e o código do PC.
 
-Use apenas em uma rede Wi-Fi confiável. A conexão entre celular e PC é local e não criptografada. O modo tarefas ajuda a planejar, mas não controla o aparelho nem acessa arquivos ou calendário. Esta é uma versão inicial de teste, não uma atualização do launcher Serpdroid.
+Use apenas em uma rede Wi-Fi confiável. A conexão entre celular e PC é local e não criptografada. O modo tarefas ajuda a planejar, mas não controla o aparelho nem acessa arquivos ou calendário. Esta é uma versão inicial de teste, assinada com uma chave de depuração e distribuída como pré-lançamento; não atualiza nem substitui o launcher Serpdroid. O Android pode pedir permissão para instalar apps baixados fora da loja.
 
 ## Serpdroid Plus
 
