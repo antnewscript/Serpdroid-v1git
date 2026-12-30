@@ -2,9 +2,9 @@
   "versionCode": 25,
   "versionName": "25.0",
   "notes": "Várias línguas, SerpRádio, Modo Turbo, botão SOS e animações novas.",
-  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v25.apk",
+  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1git/main/SerpdroidOS_v25.apk",
   "plusCode": 16,
   "plusName": "2.13",
-  "plusApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.13.apk",
-  "plusDirectApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.13_direto.apk"
+  "plusApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1git/main/SerpdroidPlus_v2.13.apk",
+  "plusDirectApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1git/main/SerpdroidPlus_v2.13_direto.apk"
 }

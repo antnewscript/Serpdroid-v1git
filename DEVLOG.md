@@ -100,7 +100,7 @@ Alguns recursos existem só em uma das edições ou dependem do aparelho.
 
 ## Feedback
 
-Por enquanto, mande pela aba [Issues](https://github.com/antnewscript/Serpdroid-v1/issues). Ela é pública: não escreva senha, telefone nem nada pessoal.
+Por enquanto, mande pela aba [Issues](https://github.com/antnewscript/Serpdroid-v1git/issues). Ela é pública: não escreva senha, telefone nem nada pessoal.
 
 Está vindo um envio de dentro do app, para um painel com senha. A imagem abaixo é uma **prévia com mensagens de exemplo**:
 
